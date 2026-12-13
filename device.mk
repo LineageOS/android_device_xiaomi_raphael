@@ -42,6 +42,10 @@ PRODUCT_COPY_FILES += \
 # Init
 $(call soong_config_set,xiaomi_msmnile,variant_lib,//$(LOCAL_PATH):libvariant_xiaomi_raphael)
 
+# LiveDisplay
+$(call soong_config_set_bool,livedisplay_sysfs,enable_af,true)
+$(call soong_config_set_bool,livedisplay_sysfs,enable_se,true)
+
 # NFC configs
 PRODUCT_PACKAGES += \
     libnfc-nci.conf \
